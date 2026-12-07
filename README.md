@@ -1,5 +1,7 @@
 # human-brief
 
+[![skills.sh](https://skills.sh/b/tunglt1810/human-brief)](https://skills.sh/tunglt1810/human-brief)
+
 An Agent Skill that writes and rewrites text so it is short, clear, and sounds like a person wrote it. It works in English and Vietnamese, sitting between padded AI prose and hard-to-read shorthand.
 
 ## Before and after
