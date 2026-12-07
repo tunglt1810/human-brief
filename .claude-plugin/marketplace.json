@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "human-brief",
+  "description": "Agent Skill for writing and rewriting short, clear, human text in English and Vietnamese.",
+  "owner": {
+    "name": "tunglt1810",
+    "url": "https://github.com/tunglt1810"
+  },
+  "plugins": [
+    {
+      "name": "human-brief",
+      "source": "./",
+      "description": "Write and rewrite short, clear, human text in English and Vietnamese without AI tells.",
+      "category": "writing",
+      "tags": [
+        "writing",
+        "humanize",
+        "concise",
+        "english",
+        "vietnamese"
+      ]
+    }
+  ]
+}

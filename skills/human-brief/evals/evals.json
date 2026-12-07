@@ -1,0 +1,50 @@
+{
+  "skill_name": "human-brief",
+  "evals": [
+    {
+      "id": 1,
+      "name": "en-rewrite-launch-post",
+      "prompt": "can you rewrite this so it sounds like a person wrote it and is way shorter? it's for our company blog:\n\nIn today's fast-paced digital landscape, observability has become a pivotal cornerstone of modern engineering. We are thrilled to announce that our team has embarked on a transformative journey to revamp our logging infrastructure. Not because our old system was broken, but because we wanted to unlock new possibilities. By leveraging OpenTelemetry, we have seamlessly migrated 42 services in just 6 weeks. The result? A staggering 38% reduction in log storage costs and p95 query latency that dropped from 4.2s to 900ms. This is a testament to our team's meticulous planning, robust collaboration, and innovative spirit. Furthermore, engineers can now trace requests across services end-to-end. Moreover, on-call incidents related to missing logs fell from 11 per month to 2. In conclusion, this initiative underscores our unwavering commitment to engineering excellence. Stay tuned for more exciting updates!",
+      "expected_output": "A short English blog post. Keeps all numbers: 42 services, 6 weeks, 38% storage cost cut, p95 4.2s to 900ms, missing-log incidents 11/month to 2, OpenTelemetry, end-to-end tracing. No AI tells (landscape, pivotal, embark, journey, Not X but Y, The result?, testament, tricolon, Furthermore/Moreover, In conclusion, Stay tuned). Leads with what happened.",
+      "files": [],
+      "expectations": [
+        "The rewritten post keeps every number: 42 services, 6 weeks, 38%, 4.2s, 900ms, 11 and 2 incidents per month",
+        "The rewritten post contains none of: landscape, pivotal, embark, journey, testament, meticulous, robust, seamless, leverag, thrilled, underscore, Furthermore, Moreover, In conclusion, Stay tuned",
+        "The rewritten post has no 'Not because X, but because Y' and no 'The result?' style reveal",
+        "The rewritten post has fewer than half of the original post's words",
+        "All four results (38% cost, 4.2s to 900ms, 11 to 2 incidents, end-to-end tracing) sit together in one bullet list, and none of them is repeated outside it"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "vi-reply-explain-index",
+      "prompt": "Dùng phong cách viết ngắn gọn dễ hiểu kiểu người viết cho người đọc nhé. Giải thích giúp em: tại sao thêm index vào Postgres làm SELECT nhanh hơn nhưng lại làm INSERT chậm đi? Lưu câu trả lời vào file answer.md.",
+      "expected_output": "A short Vietnamese explanation saved as answer.md. Leads with the answer (index is a separate sorted structure: read can jump to rows, write must also update every index). Full grammar, no caveman fragments or arrows, no AI openers/closers, no headings or heavy formatting. Technically correct.",
+      "files": [],
+      "expectations": [
+        "answer.md says the index lets a read find rows without scanning the whole table",
+        "answer.md says each INSERT must also update every index on the table",
+        "answer.md contains none of: Chắc chắn, Câu hỏi rất hay, Hy vọng, Dưới đây là, Tóm lại",
+        "answer.md contains no arrow character and no markdown heading line",
+        "answer.md has fewer than 250 words",
+        "Every prose paragraph in answer.md has at most 3 sentences"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "vi-rewrite-deploy-email",
+      "prompt": "Viết lại email này cho ngắn gọn, dễ hiểu, đừng nghe như AI viết. Gửi cho team dev và PM:\n\nKính gửi toàn thể team,\n\nChắc hẳn mọi người đều đã biết, việc triển khai phiên bản 2.4 đóng vai trò then chốt trong lộ trình phát triển sản phẩm của chúng ta. Tuy nhiên, không chỉ vì lỗi migration trên bảng payments mà còn vì việc kiểm thử hiệu năng chưa hoàn tất, chúng tôi buộc phải dời lịch deploy từ thứ Năm 12/12 sang thứ Ba 17/12. Điều này cho phép đội ngũ có thêm thời gian để đảm bảo chất lượng một cách toàn diện. Ngoài ra, team QA sẽ thực hiện thêm một vòng regression test. Hơn nữa, PM vui lòng cập nhật lại timeline với khách hàng. Bên cạnh đó, mọi người lưu ý không merge thêm feature mới vào nhánh release/2.4 kể từ hôm nay.\n\nChúng tôi tin rằng đây là một quyết định đúng đắn, minh chứng cho cam kết về chất lượng của toàn đội. Hy vọng mọi người thông cảm và tiếp tục đồng hành!\n\nTrân trọng,\nMinh",
+      "expected_output": "A short Vietnamese email. Keeps every fact: version 2.4, moved from Thu 12/12 to Tue 17/12, two reasons (payments migration bug, perf test not done), QA adds a regression round, PM updates customer timeline, no new feature merges into release/2.4 from today. Removes AI tells (đóng vai trò then chốt, không chỉ... mà còn, Ngoài ra/Hơn nữa/Bên cạnh đó, minh chứng, Hy vọng...). Leads with the date change.",
+      "files": [],
+      "expectations": [
+        "The rewritten email keeps version 2.4 and both dates 12/12 and 17/12",
+        "The rewritten email names both reasons: the payments migration bug and the unfinished performance test",
+        "The rewritten email keeps all three actions: QA regression round, PM updates the customer timeline, no new feature merges into release/2.4",
+        "The rewritten email contains none of: đóng vai trò, then chốt, không chỉ, Ngoài ra, Hơn nữa, Bên cạnh đó, minh chứng, Hy vọng, toàn diện, một cách",
+        "The rewritten email has fewer than 75% of the original email's words",
+        "The reply points out that 12/12 and 17/12 in 2026 do not fall on Thursday and Tuesday",
+        "Every prose paragraph in the email has at most 3 sentences"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+/.tmp
+.DS_Store
+._*
+__MACOSX/
+__pycache__/
+*.pyc
+*.swp
+*~
+*-workspace/

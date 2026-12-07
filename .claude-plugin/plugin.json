@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "human-brief",
+  "displayName": "Human Brief",
+  "version": "1.0.0",
+  "description": "Write and rewrite short, clear, human text in English and Vietnamese without AI tells.",
+  "author": {
+    "name": "tunglt1810",
+    "url": "https://github.com/tunglt1810"
+  },
+  "homepage": "https://github.com/tunglt1810/human-brief",
+  "repository": "https://github.com/tunglt1810/human-brief",
+  "license": "MIT",
+  "keywords": [
+    "agent-skill",
+    "writing",
+    "humanize",
+    "concise",
+    "english",
+    "vietnamese"
+  ]
+}
