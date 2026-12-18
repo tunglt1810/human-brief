@@ -1,7 +1,5 @@
 # human-brief
 
-[![skills.sh](https://skills.sh/b/tunglt1810/human-brief)](https://skills.sh/tunglt1810/human-brief)
-
 `human-brief` is an [Agent Skill](https://agentskills.io) that writes and rewrites short, plain English and Vietnamese. It cuts AI filler without dropping into hard-to-read shorthand.
 
 ## Before and after
